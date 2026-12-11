@@ -1,5 +1,5 @@
 // The purpose of this file is to allow the user to read the book/comic they have downloaded
-// The new version will have seperate methods for doing so for different file types
+// The new version will have separate methods for doing so for different file types
 
 // import 'dart:io';
 import 'package:flutter/material.dart';
